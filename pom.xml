@@ -9,7 +9,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>fr.paris.lutece.plugins</groupId>
     <artifactId>library-lucene</artifactId>
-    <version>6.0.1-SNAPSHOT</version>
+    <version>6.0.2-SNAPSHOT</version>
     <packaging>lutece-plugin</packaging>
     <name>Lutece Analyzers and indexers</name>
     <description>Analyzers and indexers for search with Lucene</description>
